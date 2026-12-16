@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дементьев Андрей Сергеевич — AI-инженер · Портфолио</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%96%3C/text%3E%3C/svg%3E">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#070b14;--card:#0d1526;--line:rgba(148,163,184,.15);--text:#e7ecf5;--muted:#93a1b8;--cyan:#22d3ee;--violet:#a78bfa;--grad:linear-gradient(90deg,#22d3ee,#a78bfa)}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+section{padding:58px 0}
+h2{font-size:26px;margin-bottom:24px}
+h2 i{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero{position:relative;text-align:center;padding:92px 0 64px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 260px at 18% 10%,rgba(34,211,238,.14),transparent 70%),radial-gradient(520px 280px at 82% 16%,rgba(167,139,250,.16),transparent 70%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(148,163,184,.18) 1px,transparent 1px);background-size:28px 28px;-webkit-mask-image:linear-gradient(#000 15%,transparent);mask-image:linear-gradient(#000 15%,transparent)}
+.hero .in{position:relative}
+.avatar{width:96px;height:96px;margin:0 auto 18px;border-radius:26px;display:flex;align-items:center;justify-content:center;font-size:46px;background:linear-gradient(135deg,#13233f,#20335c);border:1px solid var(--line);box-shadow:0 0 44px rgba(34,211,238,.2)}
+h1{font-size:38px}
+.role{margin-top:8px;font-size:18px;color:var(--muted)}
+.role b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.chips{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:20px}
+.chips span{padding:6px 13px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.03)}
+.btns{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px}
+.b1{background:var(--grad);color:#06121f}
+.b2{border:1px solid var(--line);color:var(--text)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+.stat b{display:block;font-size:24px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:13px;color:var(--muted)}
+.about p{color:var(--muted);font-size:16.5px;max-width:800px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.group{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.group h3{font-size:15.5px;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font-size:12.5px;padding:5px 10px;border-radius:8px;background:rgba(34,211,238,.07);border:1px solid rgba(34,211,238,.16);color:#bfeff8}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:.2s}
+.proj:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.35)}
+.proj .em{font-size:26px}
+.proj h3{font-size:17px;margin:10px 0 6px}
+.proj p{font-size:14px;color:var(--muted)}
+.proj .st{display:inline-block;margin-top:12px;font-size:12px;color:#8fd8e8;background:rgba(34,211,238,.07);border:1px solid rgba(34,211,238,.16);padding:4px 10px;border-radius:8px}
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.c{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;color:var(--text)}
+.c .em{font-size:22px}
+.c small{display:block;color:var(--muted);font-size:12px}
+.c b{font-size:14.5px;font-weight:600}
+.qr{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px;display:flex;gap:34px;align-items:center;flex-wrap:wrap;justify-content:center}
+.qr .box{background:#fff;padding:16px;border-radius:16px;line-height:0}
+.qr .info{max-width:380px}
+.qr .info h3{font-size:20px}
+.qr .info p{color:var(--muted);font-size:14.5px;margin:8px 0 16px}
+.vcf{display:inline-block;padding:11px 22px;border-radius:11px;background:var(--grad);color:#06121f;font-weight:600;text-decoration:none;font-size:14.5px;border:none;cursor:pointer}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0 40px;border-top:1px solid var(--line)}
+@media(max-width:600px){h1{font-size:30px}.qr{gap:20px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="dots"></div>
+  <div class="in wrap">
+    <div class="avatar">🤖</div>
+    <h1>Дементьев Андрей Сергеевич</h1>
+    <p class="role"><b>AI-инженер · Специалист по нейросетям</b><br>внедряю ИИ в реальные продукты — от ботов до компьютерного зрения</p>
+    <div class="chips">
+      <span>Нейросети / ML</span><span>Python</span><span>Веб-разработка</span><span>Данные</span><span>Автоматизация</span>
+    </div>
+    <div class="btns">
+      <a class="btn b1" href="#projects">Смотреть проекты</a>
+      <a class="btn b2" href="#qr">QR-визитка</a>
+    </div>
+  </div>
+</header>
+
+<section class="wrap">
+  <div class="stats">
+    <div class="stat"><b>4+</b><span>года в IT</span></div>
+    <div class="stat"><b>20+</b><span>проектов</span></div>
+    <div class="stat"><b>6</b><span>направлений</span></div>
+  </div>
+</section>
+
+<section class="wrap" id="about">
+  <h2>Обо <i>мне</i></h2>
+  <div class="about">
+    <p>Специалист по нейросетям и популярным IT-направлениям. Делаю так, чтобы ИИ приносил бизнесу пользу: обучаю и дообучаю модели, собираю чат-ботов на LLM, настраиваю генерацию контента и компьютерное зрение. Соединяю нейросети с классической разработкой — сайтами, скриптами и автоматизацией рутины.</p>
+  </div>
+</section>
+
+<section class="wrap" id="skills">
+  <h2>Навыки и <i>стек</i></h2>
+  <div class="groups">
+    <div class="group"><h3>🧠 Нейросети и ИИ</h3><div class="tags"><span>LLM</span><span>RAG</span><span>Fine-tuning</span><span>PyTorch</span><span>TensorFlow</span><span>Компьютерное зрение</span><span>Stable Diffusion</span><span>Prompt engineering</span></div></div>
+    <div class="group"><h3>💻 Разработка</h3><div class="tags"><span>Python</span><span>JavaScript</span><span>FastAPI</span><span>Node.js</span><span>React</span><span>HTML / CSS</span></div></div>
+    <div class="group"><h3>📊 Данные</h3><div class="tags"><span>SQL</span><span>Pandas</span><span>NumPy</span><span>Визуализация</span><span>Аналитика</span></div></div>
+    <div class="group"><h3>⚙️ Автоматизация</h3><div class="tags"><span>Telegram-боты</span><span>Интеграции API</span><span>Парсинг</span><span>Скрипты</span></div></div>
+  </div>
+</section>
+
+<section class="wrap" id="projects">
+  <h2>Проекты</h2>
+  <div class="projects">
+    <div class="proj">
+      <div class="em">🤖</div>
+      <h3>AI-ассистент для поддержки</h3>
+      <p>RAG-бот на базе LLM: отвечает на вопросы клиентов по базе знаний компании, работает в Telegram и на сайте.</p>
+      <span class="st">Python · LangChain · OpenAI API</span>
+    </div>
+    <div class="proj">
+      <div class="em">👁</div>
+      <h3>Компьютерное зрение</h3>
+      <p>Нейросеть распознаёт дефекты продукции на конвейере и уведомляет оператора, точность 97%.</p>
+      <span class="st">PyTorch · OpenCV</span>
+    </div>
+    <div class="proj">
+      <div class="em">🎨</div>
+      <h3>Генерация контента</h3>
+      <p>Пайплайн на Stable Diffusion: обложки и баннеры для маркетплейса в едином фирменном стиле.</p>
+      <span class="st">Python · Diffusers · API</span>
+    </div>
+    <div class="proj">
+      <div class="em">🌐</div>
+      <h3>Сайты под ключ</h3>
+      <p>Быстрые адаптивные лендинги и корпоративные сайты с интеграциями и формами заявок.</p>
+      <span class="st">HTML/CSS · JavaScript · React</span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="contacts">
+  <h2>Контакты</h2>
+  <div class="contacts">
+    <a class="c" href="tel:+79921508507"><span class="em">📞</span><span><small>Телефон</small><b>+7 992 150-85-07</b></span></a>
+    <a class="c" href="mailto:andrey.dementyev@example.com"><span class="em">✉️</span><span><small>Почта</small><b>andrey.dementyev@example.com</b></span></a>
+    <a class="c" href="https://t.me/+79377226105"><span class="em">✈️</span><span><small>Telegram</small><b>+7 937 722-61-05</b></span></a>
+    <a class="c" href="https://github.com/dementyev"><span class="em">🐙</span><span><small>GitHub</small><b>github.com/dementyev</b></span></a>
+  </div>
+</section>
+
+<section class="wrap" id="qr">
+  <h2>Цифровая <i>QR-визитка</i></h2>
+  <div class="qr">
+    <div class="box" id="qrcode"></div>
+    <div class="info">
+      <h3>Наведи камеру 📱</h3>
+      <p>QR-код ведёт на эту страницу и генерируется автоматически из адреса сайта — после публикации работает везде.</p>
+      <button class="vcf" onclick="saveContact()">💾 Сохранить контакт в телефон</button>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Дементьев Андрей Сергеевич · AI-инженер</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+new QRCode(document.getElementById("qrcode"),{text:window.location.href,width:200,height:200,colorDark:"#0b1220",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.H});
+function saveContact(){
+  var v=["BEGIN:VCARD","VERSION:3.0","FN:Дементьев Андрей Сергеевич","TITLE:AI-инженер · Специалист по нейросетям","TEL;TYPE=CELL:+79921508507","EMAIL:andrey.dementyev@example.com","URL:"+location.href,"END:VCARD"].join("\n");
+  var b=new Blob([v],{type:"text/vcard;charset=utf-8"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(b);a.download="contact.vcf";a.click();
+}
+</script>
+</body>
+</html>
