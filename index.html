@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Дементьев Андрей Сергеевич — AI-инженер · Портфолио</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <style>
     *{margin:0;padding:0;box-sizing:border-box}
     :root{--bg:#070b14;--card:#0d1526;--line:rgba(148,163,184,.15);--text:#e7ecf5;--muted:#93a1b8;--grad:linear-gradient(90deg,#22d3ee,#a78bfa)}
@@ -97,133 +98,66 @@
     </style>
   </head>
   <body>
-    <header class="hero">
-      <div class="dots"></div>div>
-      <div class="in wrap">
-        <div class="avatar">🤖</div>div>
-        <h1>Дементьев Андрей Сергеевич</h1>
-      <p class="role"><b>AI-инженер · Специалист по нейросетям</b><br>внедряю ИИ в реальные продукты — от ботов до компьютерного зрения</p>p>
-      <div class="chips">
-      <span>Нейросети / ML</span><span>Python</span><span>Веб-разработка</span><span>Данные</span><span>Автоматизация</span>
-      </div>div>
-      <div class="btns">
-      <a class="btn b1" href="#projects">Смотреть проекты</a>a>
-      <a class="btn b2" href="#qr">QR-визитка</a>a>
-      </div>div>
-      </div>div>
-    </header>header>
-  <section class="wrap">
-  <div class="stats">
-  <div class="stat"><b>4+</b><span>года в IT</span></div>div>
-  <div class="stat"><b>20+</b><span>проектов</span></div>div>
-  <div class="stat"><b>6</b><span>направлений</span></div>div>
-  </div>div>
-  </section>section>
-  <section class="wrap" id="about">
-  <h2>Обо <i>мне</i></h2>
-  <div class="about">
-  <p>Специалист по нейросетям и популярным IT-направлениям. Делаю так, чтобы ИИ приносил бизнесу пользу: обучаю и дообучаю модели, собираю чат-ботов на LLM, настраиваю генерацию контента и компьютерное зрение. Соединяю нейросети с классической разработкой — сайтами, скриптами и автоматизацией рутины.</p>
-  </div>div>
-  </section>section>
-  <section class="wrap" id="skills">
-  <h2>Навыки и <i>стек</i></h2>
-  <div class="groups">
-  <div class="group"><h3>🧠 Нейросети и ИИ</h3><div class="tags"><span>LLM</span><span>RAG</span><span>Fine-tuning</span><span>PyTorch</span><span>TensorFlow</span><span>Компьютерное зрение</span><span>Stable Diffusion</span><span>Prompt engineering</span></div>div></div>div>
-  <div class="group"><h3>💻 Разработка</h3><div class="tags"><span>Python</span><span>JavaScript</span><span>FastAPI</span><span>Node.js</span><span>React</span><span>HTML / CSS</span></div>div></div>div>
-  <div class="group"><h3>📊 Данные</h3><div class="tags"><span>SQL</span><span>Pandas</span><span>NumPy</span><span>Визуализация</span><span>Аналитика</span></div>div></div>div>
-  <div class="group"><h3>⚙️ Автоматизация</h3><div class="tags"><span>Telegram-боты</span><span>Интеграции API</span><span>Парсинг</span><span>Скрипты</span></div>div></div>div>
-  </div>div>
-  </section>section>
-  <section class="wrap" id="projects">
-  <h2>Проекты</h2>
-  <p style="color:var(--muted);font-size:14px;margin-bottom:18px">Нажмите на карточку, чтобы посмотреть живую демонстрацию проекта 👇</p>
-  <div class="projects">
-  <div class="proj" onclick="openDemo('d1')">
-  <div class="em">🤖</div>div>
-  <h3>AI-ассистент для поддержки</h3>
-  <p>RAG-бот на базе LLM: отвечает на вопросы клиентов по базе знаний компании, работает в Telegram и на сайте.</p>
-  <span class="st">Python · LangChain · OpenAI API</span><br>
-  <span class="demo">▶ Смотреть демо</span>
-  </div>div>
-  <div class="proj" onclick="openDemo('d2')">
-  <div class="em">👁</div>div>
-  <h3>Компьютерное зрение</h3>
-  <p>Нейросеть распознаёт дефекты продукции на конвейере и уведомляет оператора, точность 97%.</p>
-  <span class="st">PyTorch · OpenCV</span><br>
-  <span class="demo">▶ Смотреть демо</span>
-  </div>div>
-  <div class="proj" onclick="openDemo('d3')">
-  <div class="em">🎨</div>div>
-  <h3>Генерация контента</h3>
-  <p>Пайплайн на Stable Diffusion: обложки и баннеры для маркетплейса в едином фирменном стиле.</p>
-  <span class="st">Python · Diffusers · API</span><br>
-  <span class="demo">▶ Смотреть демо</span>
-  </div>div>
-  <div class="proj" onclick="openDemo('d4')">
-  <div class="em">🌐</div>div>
-  <h3>Сайты под ключ</h3>
-  <p>Быстрые адаптивные лендинги и корпоративные сайты с интеграциями и формами заявок.</p>
-  <span class="st">HTML/CSS · JavaScript · React</span><br>
-  <span class="demo">▶ Смотреть демо</span>
-  </div>div>
-  <div class="proj" onclick="openDemo('d5')">
-  <div class="em">✈️</div>div>
-  <h3>Telegram-боты и автоматизация</h3>
-  <p>Боты для записи, рассылок и опросов; парсеры сайтов с выгрузкой в таблицы.</p>
-  <span class="st">Python · aiogram · API</span><br>
-  <span class="demo">▶ Смотреть демо</span>
-  </div>div>
-  <div class="proj" onclick="openDemo('d6')">
-  <div class="em">📊</div>div>
-  <h3>Аналитика данных</h3>
-  <p>Дашборды, отчёты и автоматизация рутинной работы с данными.</p>
-  <span class="st">SQL · Pandas · Визуализация</span><br>
-  <span class="demo">▶ Смотреть демо</span>
-  </div>div>
-  </div>div>
-  </section>section>
-  <section class="wrap" id="contacts">
-  <h2>Контакты</h2>
-  <div class="contacts">
-  <a class="c" href="tel:+79921508507"><span class="em">📞</span><span><small>Телефон</small><b>+7 992 150-85-07</b></span></a>a>
-  <a class="c" href="mailto:andrey.dementyev@example.com"><span class="em">✉️</span><span><small>Почта</small><b>andrey.dementyev@example.com</b></span></a>a>
-  <a class="c" href="https://t.me/+79377226105"><span class="em">✈️</span><span><small>Telegram</small><b>+7 937 722-61-05</b></span></a>a>
-  <a class="c" href="https://github.com/dementyev"><span class="em">🐙</span><span><small>GitHub</small><b>github.com/dementyev</b></span></a>a>
-  </div>div>
-  </section>section>
-  <section class="wrap" id="qr">
-  <h2>Цифровая <i>QR-визитка</i></h2>
-  <div class="qr">
-  <div class="box" id="qrcode"></div>div>
-  <div class="info">
-  <h3>Наведи камеру 📱</h3>
-  <p>QR-код ведёт на эту страницу и генерируется автоматически из адреса сайта — после публикации работает везде.</p>
-  <button class="vcf" onclick="saveContact()">💾 Сохранить контакт в телефон</button>button>
-  </div>div>
-  </div>div>
-  </section>section>
-  <footer>© 2026 Дементьев Андрей Сергеевич · AI-инженер</footer>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-  <script>
-    new QRCode(document.getElementById("qrcode"),{text:window.location.href,width:200,height:200,colorDark:"#0b1220",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.H});
-    function saveContact(){
-      var v=["BEGIN:VCARD","VERSION:3.0","FN:Дементьев Андрей Сергеевич","TITLE:AI-инженер · Специалист по нейросетям","TEL;TYPE=CELL:+79921508507","EMAIL:andrey.dementyev@example.com","URL:"+location.href,"END:VCARD"].join("\n");
-      var b=new Blob([v],{type:"text/vcard;charset=utf-8"});
-      var a=document.createElement("a");
-      a.href=URL.createObjectURL(b);a.download="contact.vcf";a.click();
-    }
-    function openDemo(id){document.getElementById(id).classList.add("open")}
-    function closeDemo(id){document.getElementById(id).classList.remove("open")}
-    document.querySelectorAll(".pmodal").forEach(function(m){m.addEventListener("click",function(e){if(e.target===m)m.classList.remove("open")})});
-    document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll(".pmodal.open").forEach(function(m){m.classList.remove("open")})});
-    var D={};
-    D.d1={t:"AI-ассистент поддержки — демонстрация",tags:["Python","LangChain","OpenAI API","RAG"],h:'<p class="pdesc">Бот ищет ответ в базе знаний компании (500+ документов) и отвечает со ссылками на источники:</p><div class="chat"><div class="msg u">Здравствуйте! Как вернуть товар, если прошло 10 дней?</div><div class="msg b">По правилам магазина возврат возможен в течение 14 дней с момента покупки. Оформить возврат можно в личном кабинете: «Заказы → Возврат».<span class="src">📄 Источник: policy_returns_v3.pdf, стр. 4</span></div><div class="msg u">А деньги когда вернутся?</div><div class="msg b">Возврат средств занимает от 3 до 5 рабочих дней после получения товара складом.<span class="src">📄 Источник: FAQ_клиенты.docx</span></div></div><p style="margin-top:12px;font-size:12.5px">⏱ Среднее время ответа: 4 сек (вручную было 15 мин)</p>'};
-    D.d2={t:"CV-контроль качества — демонстрация",tags:["PyTorch","OpenCV","YOLO","Docker"],h:'<p class="pdesc">Камера над конвейером анализирует изделия в реальном времени:</p><div class="items"><div class="itm ok">📦<span class="v">OK · 99%</span></div><div class="itm bad">📦<span class="v">дефект · 96%</span></div><div class="itm ok">📦<span class="v">OK · 99%</span></div><div class="itm ok">📦<span class="v">OK · 98%</span></div><div class="itm bad">📦<span class="v">дефект · 92%</span></div><div class="itm ok">📦<span class="v">OK · 99%</span></div></div><p class="pstat">Точность: <b>97%</b> · Скорость: <b>30 кадров/сек</b> · ⚠ Оператору отправлено уведомление о 2 дефектах</p>'};
-    D.d3={t:"Генерация баннеров — демонстрация",tags:["Stable Diffusion","Diffusers","REST API"],h:'<p class="pdesc">Массовая генерация обложек карточек товаров в едином фирменном стиле:</p><div class="gen"><div class="thumb" style="background:linear-gradient(135deg,#3949ab,#7e57c2)">🧴</div><div class="thumb" style="background:linear-gradient(135deg,#00897b,#4dd0e1)">🥤</div><div class="thumb" style="background:linear-gradient(135deg,#ef6c00,#fbbf24)">📦</div><div class="thumb" style="background:linear-gradient(135deg,#c62828,#f06292)">🎁</div><div class="thumb" style="background:linear-gradient(135deg,#455a64,#90a4ae)">⚡</div></div><button class="pbtn" onclick="this.textContent=\'✅ Сгенерировано 50 баннеров за 3 мин\'">▶ Сгенерировать партию</button><ul class="plist"><li>Единый шаблон и стиль бренда</li><li>Батч-режим: тысячи карточек за ночь</li><li>Подготовка контента ускорена в 20+ раз</li></ul>'};
-    D.d4={t:"Лендинг «СтройДом» — демонстрация",tags:["HTML/CSS","JavaScript","React","Формы заявок"],h:'<div class="landing"><div class="lg">СТРОЙДОМ</div><div class="sl">Дома под ключ за 60 дней</div><div class="cta">Оставить заявку</div></div><ul class="plist"><li>Скорость загрузки: 95/100 (PageSpeed)</li><li>Адаптивность: телефон, планшет, десктоп</li><li>Заявки летят в CRM и на почту</li><li>Конверсия: 6,8% посетителей в заявки</li></ul>'};
-    D.d5={t:"Telegram-бот записи — демонстрация",tags:["Python","aiogram","API","Парсинг"],h:'<div class="chat"><div class="msg u">/start</div><div class="msg b">Привет! Я помогу записаться на приём. Выберите услугу: 💇 Стрижка · 💅 Маникюр · 💆 Массаж</div><div class="msg u">Маникюр</div><div class="msg b">Ближайшее свободное время: завтра, 14:00 или 17:30. Что подходит?</div><div class="msg u">17:30</div><div class="msg b">✅ Записано! Завтра в 17:30. Напомню за 2 часа. Адрес: ул. Ленина, 5.</div></div><ul class="plist"><li>Запись, напоминания, рассылки, оплата</li><li>Парсер цен конкурентов в Google Sheets</li></ul>'};
-    D.d6={t:"Дашборд продаж — демонстрация",tags:["SQL","Pandas","NumPy","Визуализация"],h:'<div class="kpi"><div><small>Выручка</small><b style="color:#4ade80">+18%</b></div><div><small>Заказы</small><b style="color:#42a5f5">1 240</b></div><div><small>Средний чек</small><b style="color:#fbbf24">2 340 ₽</b></div></div><div style="background:#060b16;border:1px solid var(--line);border-radius:10px;padding:14px;font-family:monospace;color:#42a5f5;font-size:13px;line-height:1.7">▁▂▄▂▅▇▅▇█▇<br>пн вт ср чт пт сб вс — динамика недели</div><ul class="plist"><li>Автоотчёт руководителю каждое утро</li><li>Экономия 5 часов в неделю</li></ul>'};
-    (function(){
+    <script>
+      document.body.innerHTML=
+        '<header class="hero"><div class="dots"></div><div class="in wrap">'
+      +'<div class="avatar">🤖</div>'
+      +'<h1>Дементьев Андрей Сергеевич</h1>'
+      +'<p class="role"><b>AI-инженер · Специалист по нейросетям</b><br>внедряю ИИ в реальные продукты — от ботов до компьютерного зрения</p>'
+      +'<div class="chips"><span>Нейросети / ML</span><span>Python</span><span>Веб-разработка</span><span>Данные</span><span>Автоматизация</span></div>'
+      +'<div class="btns"><a class="btn b1" href="#projects">Смотреть проекты</a><a class="btn b2" href="#qr">QR-визитка</a></div>'
+      +'</div></header>'
+      +'<section class="wrap"><div class="stats">'
+      +'<div class="stat"><b>4+</b><span>года в IT</span></div>'
+      +'<div class="stat"><b>20+</b><span>проектов</span></div>'
+      +'<div class="stat"><b>6</b><span>направлений</span></div>'
+      +'</div></section>'
+      +'<section class="wrap" id="about"><h2>Обо <i>мне</i></h2><div class="about">'
+      +'<p>Специалист по нейросетям и популярным IT-направлениям. Делаю так, чтобы ИИ приносил бизнесу пользу: обучаю и дообучаю модели, собираю чат-ботов на LLM, настраиваю генерацию контента и компьютерное зрение. Соединяю нейросети с классической разработкой — сайтами, скриптами и автоматизацией рутины.</p>'
+      +'</div></section>'
+      +'<section class="wrap" id="skills"><h2>Навыки и <i>стек</i></h2><div class="groups">'
+      +'<div class="group"><h3>🧠 Нейросети и ИИ</h3><div class="tags"><span>LLM</span><span>RAG</span><span>Fine-tuning</span><span>PyTorch</span><span>TensorFlow</span><span>Компьютерное зрение</span><span>Stable Diffusion</span><span>Prompt engineering</span></div></div>'
+      +'<div class="group"><h3>💻 Разработка</h3><div class="tags"><span>Python</span><span>JavaScript</span><span>FastAPI</span><span>Node.js</span><span>React</span><span>HTML / CSS</span></div></div>'
+      +'<div class="group"><h3>📊 Данные</h3><div class="tags"><span>SQL</span><span>Pandas</span><span>NumPy</span><span>Визуализация</span><span>Аналитика</span></div></div>'
+      +'<div class="group"><h3>⚙️ Автоматизация</h3><div class="tags"><span>Telegram-боты</span><span>Интеграции API</span><span>Парсинг</span><span>Скрипты</span></div></div>'
+      +'</div></section>'
+      +'<section class="wrap" id="projects"><h2>Проекты</h2>'
+      +'<p style="color:var(--muted);font-size:14px;margin-bottom:18px">Нажмите на карточку, чтобы посмотреть живую демонстрацию проекта 👇</p>'
+      +'<div class="projects">'
+      +'<div class="proj" onclick="openDemo(\'d1\')"><div class="em">🤖</div><h3>AI-ассистент для поддержки</h3><p>RAG-бот на базе LLM: отвечает на вопросы клиентов по базе знаний компании, работает в Telegram и на сайте.</p><span class="st">Python · LangChain · OpenAI API</span><br><span class="demo">▶ Смотреть демо</span></div>'
+      +'<div class="proj" onclick="openDemo(\'d2\')"><div class="em">👁</div><h3>Компьютерное зрение</h3><p>Нейросеть распознаёт дефекты продукции на конвейере и уведомляет оператора, точность 97%.</p><span class="st">PyTorch · OpenCV</span><br><span class="demo">▶ Смотреть демо</span></div>'
+      +'<div class="proj" onclick="openDemo(\'d3\')"><div class="em">🎨</div><h3>Генерация контента</h3><p>Пайплайн на Stable Diffusion: обложки и баннеры для маркетплейса в едином фирменном стиле.</p><span class="st">Python · Diffusers · API</span><br><span class="demo">▶ Смотреть демо</span></div>'
+      +'<div class="proj" onclick="openDemo(\'d4\')"><div class="em">🌐</div><h3>Сайты под ключ</h3><p>Быстрые адаптивные лендинги и корпоративные сайты с интеграциями и формами заявок.</p><span class="st">HTML/CSS · JavaScript · React</span><br><span class="demo">▶ Смотреть демо</span></div>'
+      +'<div class="proj" onclick="openDemo(\'d5\')"><div class="em">✈️</div><h3>Telegram-боты и автоматизация</h3><p>Боты для записи, рассылок и опросов; парсеры сайтов с выгрузкой в таблицы.</p><span class="st">Python · aiogram · API</span><br><span class="demo">▶ Смотреть демо</span></div>'
+      +'<div class="proj" onclick="openDemo(\'d6\')"><div class="em">📊</div><h3>Аналитика данных</h3><p>Дашборды, отчёты и автоматизация рутинной работы с данными.</p><span class="st">SQL · Pandas · Визуализация</span><br><span class="demo">▶ Смотреть демо</span></div>'
+      +'</div></section>'
+      +'<section class="wrap" id="contacts"><h2>Контакты</h2><div class="contacts">'
+      +'<a class="c" href="tel:+79921508507"><span class="em">📞</span><span><small>Телефон</small><b>+7 992 150-85-07</b></span></a>'
+      +'<a class="c" href="mailto:andrey.dementyev@example.com"><span class="em">✉️</span><span><small>Почта</small><b>andrey.dementyev@example.com</b></span></a>'
+      +'<a class="c" href="https://t.me/+79377226105"><span class="em">✈️</span><span><small>Telegram</small><b>+7 937 722-61-05</b></span></a>'
+      +'<a class="c" href="https://github.com/dementyev"><span class="em">🐙</span><span><small>GitHub</small><b>github.com/dementyev</b></span></a>'
+      +'</div></section>'
+      +'<section class="wrap" id="qr"><h2>Цифровая <i>QR-визитка</i></h2><div class="qr">'
+      +'<div class="box" id="qrcode"></div>'
+      +'<div class="info"><h3>Наведи камеру 📱</h3><p>QR-код ведёт на эту страницу и генерируется автоматически из адреса сайта — после публикации работает везде.</p><button class="vcf" onclick="saveContact()">💾 Сохранить контакт в телефон</button></div>'
+      +'</div></section>'
+      +'<footer>© 2026 Дементьев Андрей Сергеевич · AI-инженер</footer>';
+      new QRCode(document.getElementById("qrcode"),{text:window.location.href,width:200,height:200,colorDark:"#0b1220",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.H});
+      function saveContact(){
+        var v=["BEGIN:VCARD","VERSION:3.0","FN:Дементьев Андрей Сергеевич","TITLE:AI-инженер · Специалист по нейросетям","TEL;TYPE=CELL:+79921508507","EMAIL:andrey.dementyev@example.com","URL:"+location.href,"END:VCARD"].join("\n");
+        var b=new Blob([v],{type:"text/vcard;charset=utf-8"});
+        var a=document.createElement("a");
+        a.href=URL.createObjectURL(b);a.download="contact.vcf";a.click();
+      }
+      function openDemo(id){document.getElementById(id).classList.add("open")}
+      function closeDemo(id){document.getElementById(id).classList.remove("open")}
+      var D={};
+      D.d1={t:"AI-ассистент поддержки — демонстрация",tags:["Python","LangChain","OpenAI API","RAG"],h:'<p class="pdesc">Бот ищет ответ в базе знаний компании (500+ документов) и отвечает со ссылками на источники:</p><div class="chat"><div class="msg u">Здравствуйте! Как вернуть товар, если прошло 10 дней?</div><div class="msg b">По правилам магазина возврат возможен в течение 14 дней с момента покупки. Оформить возврат можно в личном кабинете: «Заказы → Возврат».<span class="src">📄 Источник: policy_returns_v3.pdf, стр. 4</span></div><div class="msg u">А деньги когда вернутся?</div><div class="msg b">Возврат средств занимает от 3 до 5 рабочих дней после получения товара складом.<span class="src">📄 Источник: FAQ_клиенты.docx</span></div></div><p style="margin-top:12px;font-size:12.5px">⏱ Среднее время ответа: 4 сек (вручную было 15 мин)</p>'};
+      D.d2={t:"CV-контроль качества — демонстрация",tags:["PyTorch","OpenCV","YOLO","Docker"],h:'<p class="pdesc">Камера над конвейером анализирует изделия в реальном времени:</p><div class="items"><div class="itm ok">📦<span class="v">OK · 99%</span></div><div class="itm bad">📦<span class="v">дефект · 96%</span></div><div class="itm ok">📦<span class="v">OK · 99%</span></div><div class="itm ok">📦<span class="v">OK · 98%</span></div><div class="itm bad">📦<span class="v">дефект · 92%</span></div><div class="itm ok">📦<span class="v">OK · 99%</span></div></div><p class="pstat">Точность: <b>97%</b> · Скорость: <b>30 кадров/сек</b> · ⚠ Оператору отправлено уведомление о 2 дефектах</p>'};
+      D.d3={t:"Генерация баннеров — демонстрация",tags:["Stable Diffusion","Diffusers","REST API"],h:'<p class="pdesc">Массовая генерация обложек карточек товаров в едином фирменном стиле:</p><div class="gen"><div class="thumb" style="background:linear-gradient(135deg,#3949ab,#7e57c2)">🧴</div><div class="thumb" style="background:linear-gradient(135deg,#00897b,#4dd0e1)">🥤</div><div class="thumb" style="background:linear-gradient(135deg,#ef6c00,#fbbf24)">📦</div><div class="thumb" style="background:linear-gradient(135deg,#c62828,#f06292)">🎁</div><div class="thumb" style="background:linear-gradient(135deg,#455a64,#90a4ae)">⚡</div></div><button class="pbtn" onclick="this.textContent=\'✅ Сгенерировано 50 баннеров за 3 мин\'">▶ Сгенерировать партию</button><ul class="plist"><li>Единый шаблон и стиль бренда</li><li>Батч-режим: тысячи карточек за ночь</li><li>Подготовка контента ускорена в 20+ раз</li></ul>'};
+      D.d4={t:"Лендинг «СтройДом» — демонстрация",tags:["HTML/CSS","JavaScript","React","Формы заявок"],h:'<div class="landing"><div class="lg">СТРОЙДОМ</div><div class="sl">Дома под ключ за 60 дней</div><div class="cta">Оставить заявку</div></div><ul class="plist"><li>Скорость загрузки: 95/100 (PageSpeed)</li><li>Адаптивность: телефон, планшет, десктоп</li><li>Заявки летят в CRM и на почту</li><li>Конверсия: 6,8% посетителей в заявки</li></ul>'};
+      D.d5={t:"Telegram-бот записи — демонстрация",tags:["Python","aiogram","API","Парсинг"],h:'<div class="chat"><div class="msg u">/start</div><div class="msg b">Привет! Я помогу записаться на приём. Выберите услугу: 💇 Стрижка · 💅 Маникюр · 💆 Массаж</div><div class="msg u">Маникюр</div><div class="msg b">Ближайшее свободное время: завтра, 14:00 или 17:30. Что подходит?</div><div class="msg u">17:30</div><div class="msg b">✅ Записано! Завтра в 17:30. Напомню за 2 часа. Адрес: ул. Ленина, 5.</div></div><ul class="plist"><li>Запись, напоминания, рассылки, оплата</li><li>Парсер цен конкурентов в Google Sheets</li></ul>'};
+      D.d6={t:"Дашборд продаж — демонстрация",tags:["SQL","Pandas","NumPy","Визуализация"],h:'<div class="kpi"><div><small>Выручка</small><b style="color:#4ade80">+18%</b></div><div><small>Заказы</small><b style="color:#42a5f5">1 240</b></div><div><small>Средний чек</small><b style="color:#fbbf24">2 340 ₽</b></div></div><div style="background:#060b16;border:1px solid var(--line);border-radius:10px;padding:14px;font-family:monospace;color:#42a5f5;font-size:13px;line-height:1.7">▁▂▄▂▅▇▅▇█▇<br>пн вт ср чт пт сб вс — динамика недели</div><ul class="plist"><li>Автоотчёт руководителю каждое утро</li><li>Экономия 5 часов в неделю</li></ul>'};
       for(var k in D){
         var m=document.createElement("div");
         m.className="pmodal";
@@ -231,11 +165,12 @@
         m.innerHTML='<div class="pwin"><div class="pbar"><i class="d" style="background:#f87171"></i><i class="d" style="background:#fbbf24"></i><i class="d" style="background:#4ade80"></i><span class="nm">'+D[k].t+'</span><button class="x" onclick="closeDemo(\''+k+'\')">✕</button></div><div class="pbody"><div class="ptags">'+D[k].tags.map(function(t){return "<span>"+t+"</span>"}).join("")+'</div>'+D[k].h+'</div></div>';
         document.body.appendChild(m);
       }
-    })();
-  </script>
+      document.querySelectorAll(".pmodal").forEach(function(m){m.addEventListener("click",function(e){if(e.target===m)m.classList.remove("open")})});
+      document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll(".pmodal.open").forEach(function(m){m.classList.remove("open")})});
+    </script>
   </body>
-</html>html>
-  </script></footer></p></b></b></small></p></p></i></span></span></b></h1>
+</html>
+    </script>
   </body>
   </style></title>
   </head>
