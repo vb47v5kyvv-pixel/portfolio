@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Визитка — Дементьев Андрей Сергеевич · AI-инженер</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:"Segoe UI",system-ui,sans-serif;background:#070b14;color:#e7ecf5;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:26px 14px;line-height:1.5}
+    .card{width:100%;max-width:920px;background:linear-gradient(135deg,#0d1526,#101c33);border:1px solid rgba(148,163,184,.18);border-radius:24px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.55);position:relative}
+    .card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 240px at 88% 8%,rgba(34,211,238,.16),transparent 70%),radial-gradient(380px 220px at 6% 96%,rgba(167,139,250,.14),transparent 70%);pointer-events:none}
+    .top{display:flex;gap:26px;padding:30px 30px 18px;position:relative;flex-wrap:wrap}
+    .photo-ph{flex:0 0 170px;height:210px;border-radius:18px;border:2px dashed rgba(34,211,238,.45);background:rgba(34,211,238,.05);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#7ad7e8;text-align:center;font-size:12px;padding:10px}
+    .photo-ph .ic{font-size:38px;opacity:.85}
+    .photo-ph img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+    .head{flex:1;min-width:250px}
+    .badge{display:inline-block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#8fd8e8;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.22);padding:4px 11px;border-radius:999px}
+    h1{font-size:31px;line-height:1.15;margin:12px 0 6px}
+    .role{font-size:16px;background:linear-gradient(90deg,#22d3ee,#a78bfa);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:600}
+    .desc{font-size:13.5px;color:#93a1b8;margin-top:10px;max-width:480px}
+    .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+    .tags span{font-size:11.5px;padding:4px 10px;border-radius:8px;background:rgba(167,139,250,.09);border:1px solid rgba(167,139,250,.22);color:#d6c9ff}
+    .mid{display:flex;gap:22px;padding:6px 30px 28px;position:relative;flex-wrap:wrap}
+    .col{flex:1;min-width:250px}
+    h2{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#8fd8e8;margin-bottom:10px}
+    .serv li{list-style:none;font-size:13.5px;color:#c9d4e6;padding:6px 0;border-bottom:1px dashed rgba(148,163,184,.14);display:flex;justify-content:space-between;gap:10px}
+    .serv li span{color:#93a1b8;font-size:12.5px;white-space:nowrap}
+    .contacts a{display:flex;gap:10px;align-items:center;color:#e7ecf5;text-decoration:none;font-size:13.5px;padding:6px 0}
+    .contacts a b{font-weight:600}
+    .contacts .ic{font-size:16px;width:22px;text-align:center}
+    .qr-wrap{flex:0 0 172px;display:flex;flex-direction:column;align-items:center;gap:10px;align-self:flex-end}
+    .qr-box{background:#fff;padding:10px;border-radius:14px;line-height:0}
+    .qr-cap{font-size:11px;color:#93a1b8;text-align:center;max-width:172px}
+    .site{font-size:12px;color:#8fd8e8;text-align:center;word-break:break-all}
+    .bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 30px 22px;border-top:1px solid rgba(148,163,184,.14);position:relative}
+    .bottom small{color:#93a1b8;font-size:12px}
+    .bottom a{color:#8fd8e8;text-decoration:none;font-size:13px}
+    .printbtn{background:linear-gradient(90deg,#22d3ee,#a78bfa);color:#06121f;border:none;border-radius:10px;padding:10px 20px;font-weight:700;font-size:13.5px;cursor:pointer}
+    @media print{
+      html,body{background:#fff;color:#111;display:block;padding:0;min-height:0}
+      .card{max-width:none;background:#fff;border:1px solid #ddd;box-shadow:none;border-radius:0}
+      .card::before{display:none}
+      h1{color:#111}.photo-ph{color:#5b6778;border-color:#9bb}
+      .desc,.serv li span,.qr-cap,.bottom small,.contacts a,.serv li{color:#333}
+      .bottom a{color:#0a6}
+      .no-print{display:none!important}
+    }
+    @media(max-width:640px){h1{font-size:24px}.top{padding:20px}.mid{padding:6px 20px 20px}.bottom{padding:14px 20px 18px}.qr-wrap{flex-basis:100%;align-items:center}}
+    </style>
+  </head>
+  <body>
+    <script>
+      document.body.innerHTML=`
+      <div class="card">
+      <div class="top">
+      <div class="photo-ph" id="photoSlot"><span class="ic">📷</span><span>Место для фото<br>170×210</span></div>
+      <div class="head">
+      <span class="badge">AI Engineer · Digital Business Card</span>
+      <h1>Дементьев Андрей Сергеевич</h1>
+      <div class="role">AI-инженер · Специалист по нейросетям</div>
+      <p class="desc">Внедряю ИИ в реальные продукты: чат-боты на LLM, компьютерное зрение, автоматизацию бизнеса и сайты под ключ.</p>
+      <div class="tags"><span>LLM · RAG</span><span>PyTorch</span><span>Python</span><span>FastAPI</span><span>React</span><span>Stable Diffusion</span></div>
+      </div>
+      </div>
+      <div class="mid">
+      <div class="col">
+      <h2>Чем могу помочь</h2>
+      <ul class="serv">
+      <li>Чат-бот на LLM <span>от 15 000 ₽</span></li>
+      <li>Компьютерное зрение <span>от 25 000 ₽</span></li>
+      <li>Сайт под ключ <span>от 12 000 ₽</span></li>
+      <li>Автоматизация и боты <span>от 8 000 ₽</span></li>
+      </ul>
+      </div>
+      <div class="col">
+      <h2>Контакты</h2>
+      <div class="contacts">
+      <a href="tel:+79921508507"><span class="ic">📞</span><b>+7 992 150-85-07</b></a>
+      <a href="mailto:andrey.dementyev@example.com"><span class="ic">✉️</span><b>andrey.dementyev@example.com</b></a>
+      <a href="https://t.me/+79377226105"><span class="ic">✈️</span><b>Telegram: +7 937 722-61-05</b></a>
+      </div>
+      </div>
+      <div class="qr-wrap">
+      <div class="qr-box" id="qrcode"></div>
+      <div class="site">vb47v5kyvv-pixel.github.io/portfolio</div>
+      <div class="qr-cap">Наведите камеру — откроется портфолио со всеми проектами</div>
+      </div>
+      </div>
+      <div class="bottom">
+      <small>© 2026 Дементьев Андрей Сергеевич · Портфолио и резюме на сайте</small>
+      <span class="no-print"><a href="index.html">← На сайт</a> &nbsp; <button class="printbtn" onclick="window.print()">🖨 Сохранить в PDF</button></span>
+      </div>
+      </div>`;
+      var vcard=["BEGIN:VCARD","VERSION:3.0","FN:Дементьев Андрей Сергеевич","TITLE:AI-инженер · Специалист по нейросетям","TEL;TYPE=CELL:+79921508507","EMAIL:andrey.dementyev@example.com","URL:https://vb47v5kyvv-pixel.github.io/portfolio/","END:VCARD"].join("\n");
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script>
+      new QRCode(document.getElementById("qrcode"),{text:"https://vb47v5kyvv-pixel.github.io/portfolio/",width:152,height:152,colorDark:"#0b1220",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.H});
+    </script>
+  </body>
+</html>html>
+    </script>
+    </script>
+  </body>
+  </style></title>
+  </head>
